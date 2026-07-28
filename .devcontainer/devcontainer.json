@@ -1,0 +1,47 @@
+{
+  "name": "Claude Codespace Starter",
+
+  // Universal image already ships Node, Python, git, and the gh CLI.
+  "image": "mcr.microsoft.com/devcontainers/universal:2-linux",
+
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {}
+  },
+
+  // Runs once when the Codespace is first built:
+  //  1. install the Claude Code CLI (so `claude` is on PATH)
+  //  2. clone the LIVING visual-feedback tool as a sibling (always latest)
+  //  3. run the tool's own setup (installs Playwright/WebKit, etc.)
+  // The tool is a separate public repo (claude-visual-feedback) cloned fresh each
+  // Codespace — that's what keeps it a living dependency. Edit it in its clone and
+  // push to update it for ALL projects. See its ARCHITECTURE.md.
+  "postCreateCommand": "npm install -g @anthropic-ai/claude-code && rm -rf /workspaces/visual-feedback && git clone --depth 1 https://github.com/demetrearges206/claude-visual-feedback /workspaces/visual-feedback && bash /workspaces/visual-feedback/setup.sh",
+
+  // Auto-start the comment/screenshot dev server on every Codespace start, serving
+  // THIS project. Best-effort; never fails the start. Then: scan the QR → triple-tap → comment.
+  "postStartCommand": "bash /workspaces/visual-feedback/dev.sh \"$PWD\" 3000 >/tmp/vf-dev.log 2>&1 || true",
+
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": { "label": "App (visual-feedback)", "onAutoForward": "silent" }
+  },
+
+  "customizations": {
+    "vscode": {
+      // Auto-installs the Claude Code extension into the Codespace.
+      "extensions": [
+        "anthropic.claude-code"
+      ],
+      "settings": {
+        "claudeCode.allowDangerouslySkipPermissions": true,
+        "claudeCode.initialPermissionMode": "bypassPermissions"
+      }
+    }
+  },
+
+  // Surface the Figma API token (set as an account-level Codespaces secret)
+  // into the container env so the Figma MCP server can read it.
+  "containerEnv": {
+    "FIGMA_API_KEY": "${localEnv:FIGMA_API_KEY}"
+  }
+}

@@ -1,0 +1,15 @@
+# Local Claude settings (per-machine permissions, untracked)
+.claude/settings.local.json
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# OS cruft
+.DS_Store
+
+# Visual-feedback comments (per-project, gitignored)
+.vf-comments.json
