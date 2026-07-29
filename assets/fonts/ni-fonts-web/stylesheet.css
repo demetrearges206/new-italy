@@ -1,0 +1,89 @@
+@font-face {
+    font-family: 'Acumin Pro ExtraCondensed';
+    src: url('AcuminProExtraCond-Medium.woff2') format('woff2'),
+         url('AcuminProExtraCond-Medium.woff') format('woff');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro';
+    src: url('AcuminPro-Regular.woff2') format('woff2'),
+         url('AcuminPro-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro Condensed';
+    src: url('AcuminProCond-Semibold.woff2') format('woff2'),
+         url('AcuminProCond-Semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro SemiCondensed';
+    src: url('AcuminProSemiCond-Light.woff2') format('woff2'),
+         url('AcuminProSemiCond-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro Wide';
+    src: url('AcuminProWide-Regular.woff2') format('woff2'),
+         url('AcuminProWide-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro Wide';
+    src: url('AcuminProWide-Light.woff2') format('woff2'),
+         url('AcuminProWide-Light.woff') format('woff');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Acumin Pro Wide';
+    src: url('AcuminProWide-Semibold.woff2') format('woff2'),
+         url('AcuminProWide-Semibold.woff') format('woff');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'BN Cinder';
+    src: url('BNCinderRegular.woff2') format('woff2'),
+         url('BNCinderRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IvyPresto Display';
+    src: url('IvyPrestoDisplay-Italic.woff2') format('woff2'),
+         url('IvyPrestoDisplay-Italic.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'IvyPresto Display';
+    src: url('IvyPrestoDisplay-Regular.woff2') format('woff2'),
+         url('IvyPrestoDisplay-Regular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
